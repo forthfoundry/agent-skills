@@ -229,7 +229,7 @@ to an existing requirement.
 
 | Field | Holds |
 |---|---|
-| `title` | A short name for the scenario: "Tip on a completed trip", "No payment method on file" |
+| `title` | What the criterion asserts, led by its outcome: "A tip can be added to a completed trip", "Checkout is blocked without a payment method" |
 | `precondition` | The *given* — the state before the action |
 | `action` | The *when* — what the user or system does |
 | `outcome` | The single observable *then* |
@@ -253,6 +253,10 @@ against an H3 pricing cell" is design.
 - **Paths as separate ACs:** the golden path and each important failure or
   edge path (valid request; no location permission; no payment method).
 - **Measurable over adjectives:** "within 30 seconds", not "quickly".
+- **A title that says what it proves:** lead with the *then*, not the subject,
+  so a reader knows from the title alone what the criterion asserts. "A
+  subject over 70 characters is rejected", not "Subject over 70 characters";
+  a title that only names the situation doesn't say what should happen in it.
 
 **Because — origin.** One key from a fixed set:
 
