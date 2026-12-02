@@ -7,7 +7,7 @@ description: >-
   entities from tickets, docs or code. Encodes the altitude lens so each
   entity lands at the right level and implementation detail never leaks
   upward into a feature or requirement. To bootstrap a whole spec from an
-  existing codebase, use spexd-importing instead.
+  existing codebase, use the import in the Spexd app instead.
 user-invocable: true
 ---
 
